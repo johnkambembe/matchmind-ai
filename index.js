@@ -2,7 +2,11 @@
 import express from "express"
 import dotenv from "dotenv/config"
 
+import morgan from "morgan"
 const app = express()
+
+//mid
+app.use(morgan("tiny"))
 
 function serverOn() {
 
